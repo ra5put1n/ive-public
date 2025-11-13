@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ive - Conversation Recording for Apple Watch</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: #007AFF;
+            text-align: center;
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        .tagline {
+            text-align: center;
+            color: #666;
+            font-size: 1.2em;
+            margin-bottom: 40px;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .feature {
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .feature-icon {
+            font-size: 3em;
+            margin-bottom: 10px;
+        }
+        .feature h3 {
+            color: #007AFF;
+            margin: 10px 0;
+        }
+        .links {
+            text-align: center;
+            margin-top: 40px;
+        }
+        .button {
+            display: inline-block;
+            padding: 12px 30px;
+            margin: 10px;
+            background: #007AFF;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+        .button:hover {
+            background: #0051D5;
+        }
+        .button.secondary {
+            background: #5856D6;
+        }
+        .button.secondary:hover {
+            background: #4240B8;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>⌚ ive</h1>
+        <p class="tagline">Record conversations on Apple Watch. Get transcriptions on iPhone.</p>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon">🎙️</div>
+                <h3>Easy Recording</h3>
+                <p>One-tap recording on your Apple Watch. No phone needed.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">📝</div>
+                <h3>Auto Transcription</h3>
+                <p>AI-powered transcription using AssemblyAI. Get accurate text instantly.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">☁️</div>
+                <h3>Cloud Sync</h3>
+                <p>All recordings sync seamlessly between Watch and iPhone.</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🔒</div>
+                <h3>Secure & Private</h3>
+                <p>Your data is encrypted and stored securely with Firebase.</p>
+            </div>
+        </div>
+
+        <div class="links">
+            <a href="privacy.html" class="button">Privacy Policy</a>
+            <a href="https://github.com/ra5put1n/ive-public" class="button secondary">GitHub</a>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 ive. All rights reserved.</p>
+            <p>Available soon on the App Store</p>
+        </footer>
+    </div>
+</body>
+</html>
